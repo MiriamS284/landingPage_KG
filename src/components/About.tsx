@@ -34,7 +34,7 @@ export default function About() {
           }}
         >
           <Image
-            src="/images/about.jpg"
+            src="/images/about2.jpg"
             alt="Karsten Gerth"
             fill
             sizes="(max-width:768px) 100vw, 50vw"
