@@ -1,0 +1,111 @@
+{
+  "nav": {
+    "about": "About",
+    "concept": "Concept",
+    "blog": "Blog",
+    "contact": "Contact",
+    "cta": "Free Consultation"
+  },
+  "hero": {
+    "eyebrow": "Personal Trainer · Altenburg Region",
+    "h1a": "Be strong.",
+    "h1b": "As a father.",
+    "h1em": "As a role model.",
+    "sub": "You juggle work, family and life. I help you become noticeably stronger in 12 weeks – with a plan that fits your life.",
+    "cta": "Book free consultation",
+    "ghost": "Learn more"
+  },
+  "stats": {
+    "s1n": "28+",
+    "s1l": "Years experience",
+    "s2n": "M.A.",
+    "s2l": "Sports Science",
+    "s3n": "CF-L2",
+    "s3l": "CrossFit Trainer",
+    "s4n": "3",
+    "s4l": "Own children"
+  },
+  "formula": "Health = Mindset + Nutrition + Movement + Sleep + Stress Management",
+  "concept": {
+    "eyebrow": "The Concept",
+    "h2": "Holistic.",
+    "h2em": "From the ground up.",
+    "lead": "No aspect of your health stands alone. I train you as a whole person.",
+    "i1": "Mindset",
+    "i2": "Nutrition",
+    "i3": "Movement",
+    "i4": "Sleep",
+    "i5": "Stress"
+  },
+  "pain": {
+    "eyebrow": "The Problem",
+    "h2": "Sound",
+    "h2em": "familiar?",
+    "lead": "You want to train – but life keeps getting in the way.",
+    "c1h": "No time",
+    "c1p": "After work, the family is waiting. The gym falls by the wayside – again.",
+    "c2h": "No plan",
+    "c2p": "Random workouts, YouTube videos – but no lasting progress.",
+    "c3h": "No energy",
+    "c3p": "You want to be active with your kids. But in the evenings you're simply drained.",
+    "c4h": "No role model",
+    "c4p": "You know health matters. But how do you actually live that?"
+  },
+  "offer": {
+    "eyebrow": "The Offer",
+    "h2": "What I do",
+    "h2em": "for you.",
+    "lead": "No one-size-fits-all. A plan that fits your life.",
+    "c1h": "Individual training plan",
+    "c1p": "Tailored to your time, your goals, your equipment. 3–4 days a week.",
+    "c2h": "Nutrition without stress",
+    "c2p": "Practical for family life. No counting, no deprivation.",
+    "c3h": "Mental strength",
+    "c3p": "Build discipline and habits that hold even when life goes sideways."
+  },
+  "process": {
+    "eyebrow": "The Process",
+    "h2": "Simple.",
+    "h2em": "Clear. Direct.",
+    "lead": "No long waiting times. No complicated onboarding.",
+    "s1h": "Initial consultation",
+    "s1p": "30 minutes. Your situation, your goals. Free, no commitment.",
+    "s2h": "Your plan",
+    "s2p": "Tailored training and nutrition plan. Clear, realistic, actionable.",
+    "s3h": "Together on track",
+    "s3p": "I guide you, adjust and keep you on course. Week after week."
+  },
+  "about": {
+    "eyebrow": "About me",
+    "quote": "\"Health isn't a question of time. It's a question of priorities – and I help you set them right.\"",
+    "quoteby": "— Karsten Gerth",
+    "b1": "M.A. Sports Science",
+    "b2": "CrossFit L2",
+    "b3": "PE Teacher",
+    "b4": "Father of 3",
+    "b5": "Altenburg Region",
+    "h2a": "I know your daily life –",
+    "h2em": "because I live it.",
+    "p1": "I'm Karsten, born 1990, married and father of three. I know exactly what it feels like to juggle family, work and training.",
+    "p2": "M.A. Sports Science (FSU Jena), CrossFit Level 2 Trainer, six years in public health promotion – and a passionate athlete for 28 years.",
+    "p3": "For me, health isn't a lifestyle choice. It's an attitude – towards yourself and your family."
+  },
+  "testi": {
+    "eyebrow": "Testimonials",
+    "h2": "Real",
+    "h2em": "results.",
+    "lead": "From men who know your daily life.",
+    "c1t": "\"Finally a plan that fits my routine. After 10 weeks I feel better than I did in my early 30s. My kids notice it.\"",
+    "c1by": "Marcus T., 41 – father of 2",
+    "c2t": "\"Karsten thinks ahead. He knows when to push and when to ease off. I've never had a trainer like this.\"",
+    "c2by": "Tobias M., 38 – father of 3"
+  },
+  "cta": {
+    "h2a": "Ready for the",
+    "h2em": "first step?",
+    "p": "Free consultation – 30 minutes, no pressure, just clarity.",
+    "placeholder": "Your email address",
+    "btn": "Get in touch →",
+    "note": "No spam. No subscription. Just an honest conversation."
+  }
+}

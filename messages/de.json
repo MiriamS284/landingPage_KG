@@ -1,0 +1,111 @@
+{
+  "nav": {
+    "about": "Über mich",
+    "concept": "Konzept",
+    "blog": "Blog",
+    "contact": "Kontakt",
+    "cta": "Erstgespräch"
+  },
+  "hero": {
+    "eyebrow": "Personal Trainer · Altenburger Land",
+    "h1a": "Stark sein.",
+    "h1b": "Als Vater.",
+    "h1em": "Als Vorbild.",
+    "sub": "Du jonglierst Job, Familie und Alltag. Ich helfe dir, in 12 Wochen spürbar stärker zu werden – mit einem Plan, der zu deinem Leben passt.",
+    "cta": "Kostenloses Erstgespräch",
+    "ghost": "Mehr erfahren"
+  },
+  "stats": {
+    "s1n": "28+",
+    "s1l": "Jahre Erfahrung",
+    "s2n": "M.A.",
+    "s2l": "Sportwissenschaft",
+    "s3n": "CF-L2",
+    "s3l": "CrossFit Trainer",
+    "s4n": "3",
+    "s4l": "Eigene Kinder"
+  },
+  "formula": "Gesundheit = Mentalität + Ernährung + Bewegung + Schlaf + Stressmanagement",
+  "concept": {
+    "eyebrow": "Das Konzept",
+    "h2": "Ganzheitlich.",
+    "h2em": "Von Grund auf.",
+    "lead": "Kein Aspekt deiner Gesundheit steht für sich allein. Ich trainiere dich als ganzen Menschen.",
+    "i1": "Mentalität",
+    "i2": "Ernährung",
+    "i3": "Bewegung",
+    "i4": "Schlaf",
+    "i5": "Stress"
+  },
+  "pain": {
+    "eyebrow": "Das Problem",
+    "h2": "Klingt das",
+    "h2em": "bekannt?",
+    "lead": "Du willst trainieren – aber das Leben kommt dazwischen.",
+    "c1h": "Keine Zeit",
+    "c1p": "Nach der Arbeit wartet die Familie. Das Gym bleibt auf der Strecke – schon wieder.",
+    "c2h": "Kein Plan",
+    "c2p": "Random Workouts, YouTube-Videos – aber kein Fortschritt, der wirklich bleibt.",
+    "c3h": "Keine Energie",
+    "c3p": "Du willst aktiv mit deinen Kindern sein. Aber abends bist du schlicht leer.",
+    "c4h": "Kein Vorbild",
+    "c4p": "Du weißt, dass Gesundheit wichtig ist. Aber wie lebst du das wirklich vor?"
+  },
+  "offer": {
+    "eyebrow": "Das Angebot",
+    "h2": "Was ich",
+    "h2em": "für dich tue.",
+    "lead": "Kein Schema F. Ein Plan, der zu deinem Leben passt.",
+    "c1h": "Individueller Trainingsplan",
+    "c1p": "Auf deine Zeit, dein Ziel, dein Equipment zugeschnitten. 3-4 Tage die Woche.",
+    "c2h": "Ernährung ohne Stress",
+    "c2p": "Praxistauglich für den Familienalltag. Kein Zählen, kein Verzicht.",
+    "c3h": "Mentale Stärke",
+    "c3p": "Disziplin und Gewohnheiten, die auch dann halten, wenn der Alltag verrückt spielt."
+  },
+  "process": {
+    "eyebrow": "Der Weg",
+    "h2": "Einfach.",
+    "h2em": "Klar. Direkt.",
+    "lead": "Keine langen Wartezeiten. Kein kompliziertes Onboarding.",
+    "s1h": "Erstgespräch",
+    "s1p": "30 Minuten. Deine Situation, deine Ziele. Kostenlos, unverbindlich.",
+    "s2h": "Dein Plan",
+    "s2p": "Massgeschneiderter Trainings- und Ernährungsplan. Klar, realistisch, umsetzbar.",
+    "s3h": "Gemeinsam dran",
+    "s3p": "Ich begleite dich, passe an und halte dich auf Kurs. Woche für Woche."
+  },
+  "about": {
+    "eyebrow": "Über mich",
+    "quote": "Gesundheit ist keine Frage der Zeit. Es ist eine Frage der Prioritäten – und ich helfe dir, die richtig zu setzen.",
+    "quoteby": "— Karsten Gerth",
+    "b1": "M.A. Sportwissenschaft",
+    "b2": "CrossFit L2",
+    "b3": "Sportlehrer",
+    "b4": "Familienvater",
+    "b5": "Altenburger Land",
+    "h2a": "Ich kenne deinen Alltag –",
+    "h2em": "weil ich ihn lebe.",
+    "p1": "Ich bin Karsten, Jahrgang 1990, verheiratet und Vater von drei Kindern. Ich weiss genau, wie sich der Spagat zwischen Familie, Beruf und Training anfühlt.",
+    "p2": "M.A. Sportwissenschaft (FSU Jena), CrossFit Level 2 Trainer, sechs Jahre Gesundheitsförderung im öffentlichen Dienst – und seit 28 Jahren leidenschaftlicher Sportler.",
+    "p3": "Für mich ist Gesundheit keine Lifestyle-Entscheidung. Es ist eine Haltung – gegenüber dir selbst und deiner Familie."
+  },
+  "testi": {
+    "eyebrow": "Stimmen",
+    "h2": "Echte",
+    "h2em": "Ergebnisse.",
+    "lead": "Von Männern, die deinen Alltag kennen.",
+    "c1t": "Endlich ein Plan, der zu meinem Alltag passt. Nach 10 Wochen fühle ich mich besser als mit Anfang 30. Meine Kinder merken das.",
+    "c1by": "Marcus T., 41 – Vater von 2 Kindern",
+    "c2t": "Karsten denkt mit. Er weiss wann man pushen muss und wann man Luft lassen sollte. So einen Trainer hatte ich noch nie.",
+    "c2by": "Tobias M., 38 – Vater von 3 Kindern"
+  },
+  "cta": {
+    "h2a": "Bereit für den",
+    "h2em": "ersten Schritt?",
+    "p": "Kostenloses Erstgespräch – 30 Minuten, kein Druck, nur Klarheit.",
+    "placeholder": "Deine E-Mail-Adresse",
+    "btn": "Jetzt anfragen",
+    "note": "Kein Spam. Kein Abo. Nur ein ehrliches Gespräch."
+  }
+}
