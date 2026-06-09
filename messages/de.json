@@ -30,54 +30,21 @@
     "eyebrow": "Das Konzept",
     "h2": "Ganzheitlich.",
     "h2em": "Von Grund auf.",
-    "lead": "Kein Aspekt deiner Gesundheit steht für sich allein. Ich trainiere dich als ganzen Menschen.",
+    "lead": "Kein Aspekt deiner Gesundheit steht für sich allein. Ich trainiere dich als ganzen Menschen – mit Methode, Struktur und echter Verantwortung.",
     "i1": "Mentalität",
+    "i1desc": "Dein Mindset entscheidet. Ich helfe dir, Klarheit zu gewinnen und Verantwortung für deinen Körper zu übernehmen – dauerhaft, nicht kurzfristig.",
     "i2": "Ernährung",
+    "i2desc": "Keine Diäten, keine leeren Versprechen. Strukturen die funktionieren – praxistauglich für deinen Familienalltag.",
     "i3": "Bewegung",
+    "i3desc": "Individuell auf dich zugeschnitten. 3-4 Tage die Woche reichen – wenn der Plan stimmt.",
     "i4": "Schlaf",
-    "i5": "Stress"
-  },
-  "pain": {
-    "eyebrow": "Das Problem",
-    "h2": "Klingt das",
-    "h2em": "bekannt?",
-    "lead": "Du willst trainieren – aber das Leben kommt dazwischen.",
-    "c1h": "Keine Zeit",
-    "c1p": "Nach der Arbeit wartet die Familie. Das Gym bleibt auf der Strecke – schon wieder.",
-    "c2h": "Kein Plan",
-    "c2p": "Random Workouts, YouTube-Videos – aber kein Fortschritt, der wirklich bleibt.",
-    "c3h": "Keine Energie",
-    "c3p": "Du willst aktiv mit deinen Kindern sein. Aber abends bist du schlicht leer.",
-    "c4h": "Kein Vorbild",
-    "c4p": "Du weißt, dass Gesundheit wichtig ist. Aber wie lebst du das wirklich vor?"
-  },
-  "offer": {
-    "eyebrow": "Das Angebot",
-    "h2": "Was ich",
-    "h2em": "für dich tue.",
-    "lead": "Kein Schema F. Ein Plan, der zu deinem Leben passt.",
-    "c1h": "Individueller Trainingsplan",
-    "c1p": "Auf deine Zeit, dein Ziel, dein Equipment zugeschnitten. 3-4 Tage die Woche.",
-    "c2h": "Ernährung ohne Stress",
-    "c2p": "Praxistauglich für den Familienalltag. Kein Zählen, kein Verzicht.",
-    "c3h": "Mentale Stärke",
-    "c3p": "Disziplin und Gewohnheiten, die auch dann halten, wenn der Alltag verrückt spielt."
-  },
-  "process": {
-    "eyebrow": "Der Weg",
-    "h2": "Einfach.",
-    "h2em": "Klar. Direkt.",
-    "lead": "Keine langen Wartezeiten. Kein kompliziertes Onboarding.",
-    "s1h": "Erstgespräch",
-    "s1p": "30 Minuten. Deine Situation, deine Ziele. Kostenlos, unverbindlich.",
-    "s2h": "Dein Plan",
-    "s2p": "Massgeschneiderter Trainings- und Ernährungsplan. Klar, realistisch, umsetzbar.",
-    "s3h": "Gemeinsam dran",
-    "s3p": "Ich begleite dich, passe an und halte dich auf Kurs. Woche für Woche."
+    "i4desc": "Erholung ist kein Luxus, sondern Grundlage. Ohne ausreichend Schlaf kein nachhaltiger Fortschritt.",
+    "i5": "Stress",
+    "i5desc": "Männer die funktionieren aber sich selbst verloren haben. Ich helfe dir, das zu durchbrechen – ehrlich und nachhaltig."
   },
   "about": {
     "eyebrow": "Über mich",
-    "quote": "Gesundheit ist keine Frage der Zeit. Es ist eine Frage der Prioritäten – und ich helfe dir, die richtig zu setzen.",
+    "quote": "Ich habe die Vision, dass Väter nicht mehr nur funktionieren, sondern das Leben wieder lieben – mit Energie für Job, Familie und sich selbst.",
     "quoteby": "— Karsten Gerth",
     "b1": "M.A. Sportwissenschaft",
     "b2": "CrossFit L2",
@@ -86,16 +53,81 @@
     "b5": "Altenburger Land",
     "h2a": "Ich kenne deinen Alltag –",
     "h2em": "weil ich ihn lebe.",
-    "p1": "Ich bin Karsten, Jahrgang 1990, verheiratet und Vater von drei Kindern. Ich weiss genau, wie sich der Spagat zwischen Familie, Beruf und Training anfühlt.",
-    "p2": "M.A. Sportwissenschaft (FSU Jena), CrossFit Level 2 Trainer, sechs Jahre Gesundheitsförderung im öffentlichen Dienst – und seit 28 Jahren leidenschaftlicher Sportler.",
-    "p3": "Für mich ist Gesundheit keine Lifestyle-Entscheidung. Es ist eine Haltung – gegenüber dir selbst und deiner Familie."
+    "p1": "Ich bin Karsten. Dreifacher Vater, Ehemann und jemand, der nicht nur Sport studiert hat, sondern verstanden hat, wie man den Körper wieder auf Leistung bringt – OHNE auszubrennen.",
+    "p2": "In den letzten Jahren habe ich Menschen in der Reha zurück ins Leben begleitet, im Gesundheitsmanagement echte Probleme entdeckt und immer wieder dasselbe gesehen: Männer, die funktionieren – aber sich selbst längst verloren haben.",
+    "p3": "Ich glaube nicht an schnelle Lösungen oder leere Versprechen. Ich glaube daran, dass jeder Mann die Verantwortung für seinen Körper wieder übernehmen kann. Mit Strukturen statt Diäten. Schritt für Schritt."
+  },
+  "approach": {
+    "eyebrow": "Mein Ansatz",
+    "h2": "Drei Phasen.",
+    "h2em": "Ein Ergebnis.",
+    "lead": "Kein Schema F. Ein durchdachter Prozess der wirklich funktioniert.",
+    "phase1": "Anamnese",
+    "phase1items": [
+      "Anamnesebogen als Grundlage der Zusammenarbeit",
+      "Gründliches Austauschgespräch um Zusammenhänge zu verstehen",
+      "Aufdecken von Schwachstellen und Lösungsorientierung"
+    ],
+    "phase2": "Umsetzung",
+    "phase2items": [
+      "Spezifische kleine Zwischenziele",
+      "Q&A Messenger Begleitung werktags",
+      "14-tägige Check-Ins für Anpassungen",
+      "SMART-Ziel-Tracking nach dem Pareto-Prinzip",
+      "Ernährungs- und Trainingssteuerung über Kundendashboard",
+      "8 Wochen Grundlaufzeit mit monatlicher Verlängerung"
+    ],
+    "phase3": "Abschluss",
+    "phase3items": [
+      "Zugang zum Kundendashboard bis zum 12. Monat",
+      "Monatliche Coaching-Option nach der Grundlaufzeit",
+      "Neue gesunde Routinen die niemand mehr wegnehmen kann"
+    ]
+  },
+  "pain": {
+    "eyebrow": "Das Problem",
+    "h2": "Klingt das",
+    "h2em": "bekannt?",
+    "lead": "Du willst trainieren – aber das Leben kommt dazwischen. Das Problem ist nicht fehlende Disziplin. Es ist fehlende Klarheit.",
+    "c1h": "Keine Zeit",
+    "c1p": "Nach der Arbeit wartet die Familie. Das Gym bleibt auf der Strecke – schon wieder.",
+    "c2h": "Kein Plan",
+    "c2p": "Random Workouts, YouTube-Videos – aber kein Fortschritt, der wirklich bleibt.",
+    "c3h": "Keine Energie",
+    "c3p": "Du willst aktiv mit deinen Kindern sein. Aber abends bist du schlicht leer.",
+    "c4h": "Kein Vorbild",
+    "c4p": "Du weisst, dass Gesundheit wichtig ist. Aber wie lebst du das wirklich vor?"
+  },
+  "offer": {
+    "eyebrow": "Das Angebot",
+    "h2": "Was ich",
+    "h2em": "fuer dich tue.",
+    "lead": "Kein Schema F. Ein Plan, der zu deinem Leben passt.",
+    "c1h": "Individueller Trainingsplan",
+    "c1p": "Auf deine Zeit, dein Ziel, dein Equipment zugeschnitten. 3-4 Tage die Woche reichen.",
+    "c2h": "Ernaehrung ohne Stress",
+    "c2p": "Praxistauglich fuer den Familienalltag. Kein Zaehlen, kein Verzicht.",
+    "c3h": "Mentale Staerke",
+    "c3p": "Disziplin und Gewohnheiten, die auch dann halten, wenn der Alltag verrueckt spielt."
+  },
+  "process": {
+    "eyebrow": "Der Weg",
+    "h2": "Einfach.",
+    "h2em": "Klar. Direkt.",
+    "lead": "Keine langen Wartezeiten. Kein kompliziertes Onboarding.",
+    "s1h": "Erstgespraech",
+    "s1p": "30 Minuten. Deine Situation, deine Ziele. Kostenlos, unverbindlich.",
+    "s2h": "Dein Plan",
+    "s2p": "Massgefertigter Trainings- und Ernaehrungsplan. Klar, realistisch, umsetzbar.",
+    "s3h": "Gemeinsam dran",
+    "s3p": "Ich begleite dich, passe an und halte dich auf Kurs. Woche fuer Woche."
   },
   "testi": {
     "eyebrow": "Stimmen",
     "h2": "Echte",
     "h2em": "Ergebnisse.",
-    "lead": "Von Männern, die deinen Alltag kennen.",
-    "c1t": "Endlich ein Plan, der zu meinem Alltag passt. Nach 10 Wochen fühle ich mich besser als mit Anfang 30. Meine Kinder merken das.",
+    "lead": "Von Maennern, die deinen Alltag kennen.",
+    "c1t": "Endlich ein Plan, der zu meinem Alltag passt. Nach 10 Wochen fuehle ich mich besser als mit Anfang 30. Meine Kinder merken das.",
     "c1by": "Marcus T., 41 – Vater von 2 Kindern",
     "c2t": "Karsten denkt mit. Er weiss wann man pushen muss und wann man Luft lassen sollte. So einen Trainer hatte ich noch nie.",
     "c2by": "Tobias M., 38 – Vater von 3 Kindern"
@@ -103,9 +135,9 @@
   "cta": {
     "h2a": "Bereit für den",
     "h2em": "ersten Schritt?",
-    "p": "Kostenloses Erstgespräch – 30 Minuten, kein Druck, nur Klarheit.",
+    "p": "Kostenloses Erstgespraech – 30 Minuten, kein Druck, nur Klarheit.",
     "placeholder": "Deine E-Mail-Adresse",
     "btn": "Jetzt anfragen",
-    "note": "Kein Spam. Kein Abo. Nur ein ehrliches Gespräch."
+    "note": "Kein Spam. Kein Abo. Nur ein ehrliches Gespraech."
   }
 }

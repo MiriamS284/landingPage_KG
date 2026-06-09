@@ -4,14 +4,151 @@ import { useTranslations } from "next-intl";
 import { useInView } from "react-intersection-observer";
 import { motion } from "framer-motion";
 import { useIsMobile } from "@/hooks/useMediaQuery";
+import { useState } from "react";
+import { RiMentalHealthLine } from "react-icons/ri";
+import { IoNutritionOutline } from "react-icons/io5";
+import { MdSportsGymnastics } from "react-icons/md";
+import { GiSleepingBag, GiDistressSignal } from "react-icons/gi";
+import type { ReactNode } from "react";
 
-const items = [
-  { key: "i1", icon: "🧠" },
-  { key: "i2", icon: "🍎" },
-  { key: "i3", icon: "⚡" },
-  { key: "i4", icon: "🌙" },
-  { key: "i5", icon: "☯" },
-] as const;
+const items: { key: string; descKey: string; icon: ReactNode }[] = [
+  { key: "i1", descKey: "i1desc", icon: <RiMentalHealthLine /> },
+  { key: "i2", descKey: "i2desc", icon: <IoNutritionOutline /> },
+  { key: "i3", descKey: "i3desc", icon: <MdSportsGymnastics /> },
+  { key: "i4", descKey: "i4desc", icon: <GiSleepingBag /> },
+  { key: "i5", descKey: "i5desc", icon: <GiDistressSignal /> },
+];
+
+interface FlipCardProps {
+  icon: ReactNode;
+  label: string;
+  desc: string;
+  index: number;
+  inView: boolean;
+  isMobile: boolean;
+}
+
+function FlipCard({
+  icon,
+  label,
+  desc,
+  index,
+  inView,
+  isMobile,
+}: FlipCardProps) {
+  const [flipped, setFlipped] = useState(false);
+
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 20 }}
+      animate={inView ? { opacity: 1, y: 0 } : {}}
+      transition={{ duration: 0.6, delay: 0.3 + index * 0.08 }}
+      onClick={() => isMobile && setFlipped(!flipped)}
+      onMouseEnter={() => !isMobile && setFlipped(true)}
+      onMouseLeave={() => !isMobile && setFlipped(false)}
+      style={{
+        perspective: "1000px",
+        cursor: "pointer",
+        height: isMobile ? "160px" : "220px",
+        borderRight: index < 4 ? "1px solid rgba(232,184,75,0.18)" : "none",
+      }}
+    >
+      <div
+        style={{
+          position: "relative",
+          width: "100%",
+          height: "100%",
+          transformStyle: "preserve-3d",
+          transition: "transform 0.6s cubic-bezier(0.4, 0, 0.2, 1)",
+          transform: flipped ? "rotateY(180deg)" : "rotateY(0deg)",
+        }}
+      >
+        {/* Front */}
+        <div
+          style={{
+            position: "absolute",
+            inset: 0,
+            backfaceVisibility: "hidden",
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center",
+            justifyContent: "center",
+            padding: isMobile ? "1rem 0.5rem" : "2rem 1.5rem",
+            background: "#101010",
+            gap: isMobile ? "0.6rem" : "1rem",
+          }}
+        >
+          <div
+            style={{
+              width: isMobile ? "3rem" : "4.5rem",
+              height: isMobile ? "3rem" : "4.5rem",
+              borderRadius: "50%",
+              border: "1px solid rgba(232,184,75,0.25)",
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+              fontSize: isMobile ? "1.4rem" : "2rem",
+              color: "#e8b84b",
+            }}
+          >
+            {icon}
+          </div>
+          <span
+            style={{
+              fontSize: isMobile ? "0.6rem" : "0.72rem",
+              letterSpacing: "0.12em",
+              textTransform: "uppercase",
+              color: "#888",
+              textAlign: "center",
+            }}
+          >
+            {label}
+          </span>
+        </div>
+
+        {/* Back */}
+        <div
+          style={{
+            position: "absolute",
+            inset: 0,
+            backfaceVisibility: "hidden",
+            transform: "rotateY(180deg)",
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center",
+            justifyContent: "center",
+            padding: isMobile ? "1rem" : "1.5rem",
+            background: "rgba(232,184,75,0.06)",
+            border: "1px solid rgba(232,184,75,0.3)",
+            gap: "0.8rem",
+          }}
+        >
+          <span
+            style={{
+              fontSize: isMobile ? "0.6rem" : "0.7rem",
+              letterSpacing: "0.1em",
+              textTransform: "uppercase",
+              color: "#e8b84b",
+              marginBottom: "0.2rem",
+            }}
+          >
+            {label}
+          </span>
+          <p
+            style={{
+              fontSize: isMobile ? "0.72rem" : "0.82rem",
+              lineHeight: 1.7,
+              color: "#f5f2ec",
+              textAlign: "center",
+            }}
+          >
+            {desc}
+          </p>
+        </div>
+      </div>
+    </motion.div>
+  );
+}
 
 export default function Concept() {
   const t = useTranslations("concept");
@@ -86,14 +223,14 @@ export default function Concept() {
             fontSize: "0.93rem",
             lineHeight: 1.9,
             color: "#888",
-            maxWidth: "440px",
+            maxWidth: "540px",
             marginBottom: "3rem",
           }}
         >
           {t("lead")}
         </motion.p>
 
-        {/* Cards – 3 cols mobile, 5 cols desktop */}
+        {/* Flip Cards */}
         <div
           style={{
             display: "grid",
@@ -102,60 +239,29 @@ export default function Concept() {
           }}
         >
           {items.map((item, i) => (
-            <motion.div
+            <FlipCard
               key={item.key}
-              initial={{ opacity: 0, y: 20 }}
-              animate={inView ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.6, delay: 0.3 + i * 0.08 }}
-              style={{
-                display: "flex",
-                flexDirection: "column",
-                alignItems: "center",
-                justifyContent: "center",
-                padding: isMobile ? "1.5rem 0.5rem" : "3rem 1.5rem",
-                background: "#101010",
-                borderRight: isMobile
-                  ? i % 3 !== 2
-                    ? "1px solid rgba(232,184,75,0.18)"
-                    : "none"
-                  : i < 4
-                    ? "1px solid rgba(232,184,75,0.18)"
-                    : "none",
-                borderBottom:
-                  isMobile && i < 3
-                    ? "1px solid rgba(232,184,75,0.18)"
-                    : "none",
-              }}
-            >
-              <div
-                style={{
-                  width: isMobile ? "3rem" : "4rem",
-                  height: isMobile ? "3rem" : "4rem",
-                  borderRadius: "50%",
-                  border: "1px solid rgba(232,184,75,0.2)",
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  fontSize: isMobile ? "1.2rem" : "1.5rem",
-                  marginBottom: isMobile ? "0.8rem" : "1.2rem",
-                }}
-              >
-                {item.icon}
-              </div>
-              <span
-                style={{
-                  fontSize: isMobile ? "0.58rem" : "0.7rem",
-                  letterSpacing: "0.1em",
-                  textTransform: "uppercase",
-                  color: "#888",
-                  textAlign: "center",
-                }}
-              >
-                {t(item.key)}
-              </span>
-            </motion.div>
+              icon={item.icon}
+              label={t(item.key as Parameters<typeof t>[0])}
+              desc={t(item.descKey as Parameters<typeof t>[0])}
+              index={i}
+              inView={inView}
+              isMobile={isMobile}
+            />
           ))}
         </div>
+
+        {isMobile && (
+          <p
+            style={{
+              fontSize: "0.65rem",
+              color: "rgba(232,184,75,0.5)",
+              textAlign: "center",
+              marginTop: "1rem",
+              letterSpacing: "0.08em",
+            }}
+          ></p>
+        )}
       </div>
     </section>
   );

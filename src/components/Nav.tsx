@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations, useLocale } from "next-intl";
-import { useRouter, usePathname } from "next/navigation";
+import { useRouter, usePathname } from "@/navigation";
 import { useEffect, useState } from "react";
 import { useIsMobile } from "@/hooks/useMediaQuery";
 
@@ -21,8 +21,9 @@ export default function Nav() {
   }, []);
 
   const switchLocale = (newLocale: string) => {
-    const newPath = pathname.replace(`/${locale}`, `/${newLocale}`);
-    router.push(newPath);
+    // Locale aus dem Pfad entfernen für saubere Navigation
+    const cleanPath = pathname.replace(/^\/(de|en)/, "") || "/";
+    router.replace(cleanPath || "/", { locale: newLocale });
     setMenuOpen(false);
   };
 

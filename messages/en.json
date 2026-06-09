@@ -30,24 +30,71 @@
     "eyebrow": "The Concept",
     "h2": "Holistic.",
     "h2em": "From the ground up.",
-    "lead": "No aspect of your health stands alone. I train you as a whole person.",
+    "lead": "No aspect of your health stands alone. I train you as a whole person – with method, structure and real accountability.",
     "i1": "Mindset",
+    "i1desc": "Your mindset decides everything. I help you gain clarity and take responsibility for your body – permanently, not short-term.",
     "i2": "Nutrition",
+    "i2desc": "No diets, no empty promises. Structures that work – practical for your family life.",
     "i3": "Movement",
+    "i3desc": "Tailored specifically to you. 3-4 days a week is enough – when the plan is right.",
     "i4": "Sleep",
-    "i5": "Stress"
+    "i4desc": "Recovery is not a luxury, it is the foundation. Without sufficient sleep there is no sustainable progress.",
+    "i5": "Stress",
+    "i5desc": "Men who function but have lost themselves. I help you break through that – honestly and sustainably."
+  },
+  "about": {
+    "eyebrow": "About me",
+    "quote": "My vision is that fathers no longer just function, but love life again – with energy for work, family and themselves.",
+    "quoteby": "— Karsten Gerth",
+    "b1": "M.A. Sports Science",
+    "b2": "CrossFit L2",
+    "b3": "PE Teacher",
+    "b4": "Father of 3",
+    "b5": "Altenburg Region",
+    "h2a": "I know your daily life –",
+    "h2em": "because I live it.",
+    "p1": "I am Karsten. Father of three, husband, and someone who not only studied sports science but understood how to bring the body back to peak performance – WITHOUT burning out.",
+    "p2": "Over the years I have guided people back to life in rehabilitation, discovered real problems in health management, and seen the same thing over and over: men who function – but have long since lost themselves.",
+    "p3": "I do not believe in quick fixes or empty promises. I believe that every man can take responsibility for his body again. With structures instead of diets. Step by step."
+  },
+  "approach": {
+    "eyebrow": "My Approach",
+    "h2": "Three phases.",
+    "h2em": "One outcome.",
+    "lead": "No one-size-fits-all. A thoughtful process that actually works.",
+    "phase1": "Assessment",
+    "phase1items": [
+      "Detailed health questionnaire as the foundation",
+      "In-depth consultation to understand the full picture",
+      "Identifying weak points and solution-oriented planning"
+    ],
+    "phase2": "Implementation",
+    "phase2items": [
+      "Specific small interim goals",
+      "Q&A messenger support on weekdays",
+      "Bi-weekly check-ins for adjustments",
+      "SMART goal tracking with the Pareto principle",
+      "Nutrition and training management via client dashboard",
+      "8-week base program with monthly extension option"
+    ],
+    "phase3": "Completion",
+    "phase3items": [
+      "Access to the client dashboard until month 12",
+      "Monthly coaching option after the base program",
+      "New healthy routines that are yours to keep forever"
+    ]
   },
   "pain": {
     "eyebrow": "The Problem",
     "h2": "Sound",
     "h2em": "familiar?",
-    "lead": "You want to train – but life keeps getting in the way.",
+    "lead": "You want to train – but life keeps getting in the way. The problem is not missing discipline. It is missing clarity.",
     "c1h": "No time",
     "c1p": "After work, the family is waiting. The gym falls by the wayside – again.",
     "c2h": "No plan",
     "c2p": "Random workouts, YouTube videos – but no lasting progress.",
     "c3h": "No energy",
-    "c3p": "You want to be active with your kids. But in the evenings you're simply drained.",
+    "c3p": "You want to be active with your kids. But in the evenings you are simply drained.",
     "c4h": "No role model",
     "c4p": "You know health matters. But how do you actually live that?"
   },
@@ -57,7 +104,7 @@
     "h2em": "for you.",
     "lead": "No one-size-fits-all. A plan that fits your life.",
     "c1h": "Individual training plan",
-    "c1p": "Tailored to your time, your goals, your equipment. 3–4 days a week.",
+    "c1p": "Tailored to your time, your goals, your equipment. 3-4 days a week is enough.",
     "c2h": "Nutrition without stress",
     "c2p": "Practical for family life. No counting, no deprivation.",
     "c3h": "Mental strength",
@@ -75,29 +122,14 @@
     "s3h": "Together on track",
     "s3p": "I guide you, adjust and keep you on course. Week after week."
   },
-  "about": {
-    "eyebrow": "About me",
-    "quote": "\"Health isn't a question of time. It's a question of priorities – and I help you set them right.\"",
-    "quoteby": "— Karsten Gerth",
-    "b1": "M.A. Sports Science",
-    "b2": "CrossFit L2",
-    "b3": "PE Teacher",
-    "b4": "Father of 3",
-    "b5": "Altenburg Region",
-    "h2a": "I know your daily life –",
-    "h2em": "because I live it.",
-    "p1": "I'm Karsten, born 1990, married and father of three. I know exactly what it feels like to juggle family, work and training.",
-    "p2": "M.A. Sports Science (FSU Jena), CrossFit Level 2 Trainer, six years in public health promotion – and a passionate athlete for 28 years.",
-    "p3": "For me, health isn't a lifestyle choice. It's an attitude – towards yourself and your family."
-  },
   "testi": {
     "eyebrow": "Testimonials",
     "h2": "Real",
     "h2em": "results.",
     "lead": "From men who know your daily life.",
-    "c1t": "\"Finally a plan that fits my routine. After 10 weeks I feel better than I did in my early 30s. My kids notice it.\"",
+    "c1t": "Finally a plan that fits my routine. After 10 weeks I feel better than I did in my early 30s. My kids notice it.",
     "c1by": "Marcus T., 41 – father of 2",
-    "c2t": "\"Karsten thinks ahead. He knows when to push and when to ease off. I've never had a trainer like this.\"",
+    "c2t": "Karsten thinks ahead. He knows when to push and when to ease off. I have never had a trainer like this.",
     "c2by": "Tobias M., 38 – father of 3"
   },
   "cta": {
@@ -105,7 +137,7 @@
     "h2em": "first step?",
     "p": "Free consultation – 30 minutes, no pressure, just clarity.",
     "placeholder": "Your email address",
-    "btn": "Get in touch →",
+    "btn": "Get in touch",
     "note": "No spam. No subscription. Just an honest conversation."
   }
 }

@@ -38,6 +38,7 @@ export default function About() {
             alt="Karsten Gerth"
             fill
             sizes="(max-width:768px) 100vw, 50vw"
+            loading="eager"
             style={{
               objectFit: "cover",
               objectPosition: "center top",
